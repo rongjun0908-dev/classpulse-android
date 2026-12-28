@@ -1,0 +1,23 @@
+name: classpulse_demo
+description: ClassPulse Android App (Flutter Native Audio/Camera Bridge + Live API WebView)
+publish_to: none
+version: 0.2.0+3
+environment:
+  sdk: ">=3.14.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  image_picker: ^1.2.4
+  path_provider: ^2.1.7
+  permission_handler: ^13.1.1
+  record: ^7.2.0
+  webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
+dev_dependencies:
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/login.html
+    - assets/home.html
