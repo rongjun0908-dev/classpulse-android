@@ -992,7 +992,7 @@ aside{max-height:96dvh;overflow-y:auto;scrollbar-width:none}
  'use strict';
 
  const AUTH_KEY = 'classpulse.mobile.auth.v2';
- const SERVER_KEY = 'classpulse.mobile.server.v2';
+ const SERVER_KEY = 'classpulse.mobile.server.v3';
  const DB_NAME = 'classpulse_mobile_offline_v1';
  const STORE_QUEUE = 'session_queue';
 
@@ -1004,8 +1004,8 @@ aside{max-height:96dvh;overflow-y:auto;scrollbar-width:none}
   if (location.protocol === 'http:' || location.protocol === 'https:') {
    return location.origin.replace(/\/+$/, '');
   }
-  // Android Emulator 默认访问宿主机地址，真机可在“设置”或登录页随时修改为局域网 IP
-  return 'http://10.0.2.2:8000';
+  // 默认直连公网云端服务器，队友安装 APK 注册即可直接使用（也可在“设置”或登录页随时改回局域网）
+  return 'http://47.109.192.98';
  }
 
  function getServerUrl() {
