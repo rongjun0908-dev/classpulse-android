@@ -297,7 +297,7 @@ const dialog=$('dialog'),password=form.elements.password,user=form.elements.user
 const nickInput=form.elements.nickname;
 const inApp=window.parent!==window&&window.name==='classpulse-login';
 const AUTH_KEY='classpulse.mobile.auth.v2';
-const SERVER_KEY='classpulse.mobile.server.v2';
+const SERVER_KEY='classpulse.mobile.server.v3';
 
 function getServerUrl(){
   try{
@@ -305,7 +305,7 @@ function getServerUrl(){
     if(s&&/^https?:\/\//i.test(s.trim()))return s.trim().replace(/\/+$/,'');
   }catch{}
   if(location.protocol==='http:'||location.protocol==='https:')return location.origin.replace(/\/+$/,'');
-  return 'http://10.0.2.2:8000';
+  return 'http://47.109.192.98';
 }
 function setServerUrl(url){
   const clean=String(url||'').trim().replace(/\/+$/,'');
